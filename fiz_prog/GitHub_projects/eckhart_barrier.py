@@ -1,3 +1,6 @@
+
+#this code shows the graph of the Eckhart barrier potential
+
 import numpy as np
 import matplotlib.pyplot as plt
 

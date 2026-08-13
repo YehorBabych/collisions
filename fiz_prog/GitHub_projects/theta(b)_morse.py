@@ -1,3 +1,7 @@
+
+#code shows the dependence of deflection angle \theta on the impact parameter b
+#for Morse potential in Ar-Ar collisions
+
 import numpy as np
 from scipy.optimize import root_scalar
 from scipy.integrate import quad

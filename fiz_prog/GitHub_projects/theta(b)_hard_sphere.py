@@ -1,6 +1,8 @@
+
+#code plots the scattering angle as a function of the reduced impact parameter for hard sphere potential
+#the function \theta(x) is equivalent to the function \theta(b) because x = \frac{b}{\sigma} and \sigma = const
+
 import numpy as np
-from scipy.optimize import root_scalar
-from scipy.integrate import quad
 import matplotlib.pyplot as plt
 
 x = np.linspace(0, 1, 200)
