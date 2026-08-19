@@ -40,5 +40,5 @@ Represents the potential in particle collisions with a $180^\circ$ deflection an
 
 $$\psi_{n+1} = \frac{2\left(1 - \frac{5h^2}{12} k^2_n\right) \psi_n - \left(1 + \frac{h^2}{12} k^2_{n-1}\right) \psi_{n-1}}{1 + \frac{h^2}{12} k^2_{n+1}}$$
 
-Used for numerical integration of the Schrödinger equation in the Eckart potential barrier problem.
+Used for numerical integration of the Schrödinger equation in the Eckart potential barrier problem and for the radial part of the wave function.
 
