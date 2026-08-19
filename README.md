@@ -5,7 +5,7 @@ Projects and numerical simulations developed during my studies in Collision and 
 Most of the problems are based on *Quantum Molecular Collision Theory* by Millard H. Alexander.
 The solutions are presented via graphs, but the code can be easily modified to output numerical values.
 
-
+The project is conducted under the supervision by prof. dr Piotr Wcisło
 
 ## Technologies
 
